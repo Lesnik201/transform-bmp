@@ -1,0 +1,37 @@
+# Скомпилированные объектные файлы и бинарники
+*.o
+*.obj
+*.out
+*.exe
+
+# Отладочная информация
+*.dSYM/
+*.su
+*.pdb
+
+# Файлы сборки
+build/
+bin/
+obj/
+
+# Тестовые BMP-файлы (входные/выходные)
+*.bmp
+
+# VS Code
+.vscode/
+
+# Файлы редакторов/IDE
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.cmake
+
+# Логи и временные файлы
+*.log
+*.tmp
